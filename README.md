@@ -14,7 +14,7 @@ Each design lives in its own folder and includes:
 |---|---|---|---|
 | **BeagleBone AI-64 Stand (Horizontal)** | [<img src="beaglebone-ai-64-stand/bbai64-stand-with-board.png" width="220" alt="BeagleBone AI-64 horizontal stand with board">](beaglebone-ai-64-stand/README.md) | Connectors up, 30 mm open-frame heatsink clearance, 4 × M3 × 8 mm + 5th corner support post | [beaglebone-ai-64-stand/](beaglebone-ai-64-stand/README.md) |
 | **BeagleBone AI-64 Vertical Stand** | [<img src="beaglebone-ai-64-vertical-stand/bbai64-vertical-stand-with-board.png" width="220" alt="BeagleBone AI-64 vertical stand with board">](beaglebone-ai-64-vertical-stand/README.md) | Vertical, ports aiming down, 3 in (76.2 mm) port clearance, wide flared 146 × 102 mm base, 4 posts only | [beaglebone-ai-64-vertical-stand/](beaglebone-ai-64-vertical-stand/README.md) |
-| **BeagleBone AI-64 Enclosed Case** | [<img src="beaglebone-ai-64-case/bbai64-case-with-board.png" width="220" alt="BeagleBone AI-64 enclosed hexagonal-vented case">](beaglebone-ai-64-case/README.md) | 2-piece clamshell case on 6.5 mm legs, 240 hexagonal airflow vents, P8/P9 header slots, rounded button/microSD cutout, support-free print | [beaglebone-ai-64-case/](beaglebone-ai-64-case/README.md) |
+| **BeagleBone AI-64 Enclosed Case** | [<img src="beaglebone-ai-64-case/bbai64-case-with-board.png" width="220" alt="BeagleBone AI-64 enclosed hexagonal-vented case">](beaglebone-ai-64-case/README.md) | Snug-fit 2-piece case on 6.5 mm legs, 272 hex vents, recessed rear I/O bezel, P8/P9 slots, 28 × 16 mm rounded finger hole, support-free print | [beaglebone-ai-64-case/](beaglebone-ai-64-case/README.md) |
 
 ## Printing
 
