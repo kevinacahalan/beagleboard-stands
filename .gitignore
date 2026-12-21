@@ -1,0 +1,6 @@
+.cache/
+.~*.lock
+*.sc.bak
+*.gcode
+__pycache__/
+.DS_Store
