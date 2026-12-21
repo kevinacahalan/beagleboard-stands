@@ -16,18 +16,18 @@ Holds the board vertically on **4 posts only** (one per mounting hole, no 5th po
 
 ## Design
 
-- Overall envelope: 114 × 72 × 170.05 mm (fits standard 180 mm+ print beds).
-- **Port clearance:** The lowest port (Ethernet RJ45, protruding 2.57 mm past the PCB edge) sits **76.23 mm (3.00 in)** above the top of the 6 mm base and **82.23 mm (3.24 in)** above the desk.
-- **Open cable routing:** The U-shaped base leaves an 82 mm wide open channel directly under all ports (front-open for easy access) and an 82 × 73.2 mm rounded pass-through window in the back frame so cables can route straight out the back.
-- **4 mounting posts:** Tapered 11 → 6 mm over 20 mm, then a 4.8 mm × 10 mm shank (0.31 mm clear of the heatsink base plate at `MH1`) with centered 3 mm × 9 mm holes for M3 screws. Posts position the PCB 30 mm forward of the back frame, leaving 11.7 mm of open airflow behind the vertical heatsink fins.
-- **Stiffness & stability:** 6 mm base and back frame with 4 mm outer triangular gussets/spine ribs (outside the board envelope). Combined stand + board center of mass stays inside the 114 × 72 mm footprint with ≥ 27.5 mm tipping margin in every direction.
-- Editable parameters in `bbai64-vertical-stand.sc`: `base_t`, `port_clearance`, `port_overhang`, `pcb_bottom_z`, `back_offset`, `back_t`, `foot_front`, `rib_t`, `shank_h`, `post_base_d`, `post_mid_d`, `screw_top_d`, `pilot_d`, `pilot_depth`.
+- **Envelope & wide stance:** 146 × 102 × 171.55 mm (fits standard 180 mm+ print beds). The flared 7 mm thick base (`146 × 102 mm`) keeps the combined stand + board center of mass low (`Z ≈ 95 mm`) with wide tipping margins in every direction: **37.8 mm (21.7°)** rear, **64.2 mm (34.1°)** front, and **≥ 69.9 mm (≥ 36.4°)** sideways.
+- **Port clearance:** The lowest port (Ethernet RJ45, protruding 2.57 mm past the PCB edge) sits **76.23 mm (3.00 in)** above the top of the 7 mm base and **83.23 mm (3.28 in)** above the desk.
+- **Open cable routing:** The U-shaped base leaves an 81 mm wide open channel directly under all ports (front-open for easy access) and an 81 × 73.2 mm rounded pass-through window in the back frame so cables can route straight out the back.
+- **4 mounting posts:** Tapered 11 → 6 mm over 32 mm, then a 4.8 mm × 10 mm shank (0.31 mm clear of the heatsink base plate at `MH1`) with centered 3 mm × 9 mm holes for M3 screws. Posts place the PCB 42 mm forward of the back frame, leaving 23.7 mm of open airflow behind the vertical heatsink fins.
+- **Trussed structure:** 6 mm back frame with an upper diagonal brace triangulating the tall right upright (`MH1`), lateral base stabilizer wings, and 5 mm open-truss side gussets (40° self-supporting struts) for high rigidity with low upper mass.
+- Editable parameters in `bbai64-vertical-stand.sc`: `base_t`, `port_clearance`, `port_overhang`, `pcb_bottom_z`, `back_offset`, `back_t`, `foot_front`, `foot_flare`, `rib_t`, `shank_h`, `post_base_d`, `post_mid_d`, `screw_top_d`, `pilot_d`, `pilot_depth`.
 
 ![BeagleBone AI-64 vertical stand](bbai64-vertical-stand.png)
 
 ## Print and Assembly
 
-- **Print orientation:** **Lay flat on the back face** (with the 4 posts pointing straight up — rotate −90° about X / "Place on Face" in your slicer). In this orientation the stand has **zero overhangs**, requires **no supports**, prints continuous layers along the full height of the frame, and prints the M3 holes vertically.
+- **Print orientation:** **Lay flat on the back face** (with the 4 posts pointing straight up — rotate −90° about X / "Place on Face" in your slicer). In this orientation the stand has **zero overhangs** (full 146 mm flat rear base edge, 40° trussed gussets), requires **no supports**, prints continuous layers along the full height of the frame, and prints the M3 holes vertically.
 - **Print settings:** PLA or PETG, 0.2 mm layer height, 4 walls, 15% infill, no supports.
 - **Hardware:** 4 × M3 × 8 mm socket head cap screws (head diameter ≤ 5.5 mm).
 
