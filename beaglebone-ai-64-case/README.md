@@ -1,7 +1,7 @@
 # BeagleBone AI-64 Enclosed Case
 
 A compact, snug-fit, snap-together 3D-printable case for the BeagleBone AI-64, modeled in [SolidCraft](https://solidcraft.io).
-Hugs the PCB within `1.0 mm` on all sides, **snaps together cleanly with zero exterior screws** (snap-on lid + 4 symmetric snap-in corner legs), wraps **256 hexagonal vents** around the floor, roof, and all four walls, and features a clean flush rear I/O wall with chamfered port cutouts, top slots above the **P8 and P9 headers**, and a generous rounded left-side finger cutout — all designed to print **100% support-free**.
+Hugs the PCB within `1.0 mm` on all sides, **snaps together cleanly with zero exterior screws** (snap-on lid + 4 symmetric snap-in corner legs), wraps **256 hexagonal vents** around the floor, roof, and all four walls, and features a rounded, `43°`-chamfered recessed rear I/O bay with generous standard-cable clearances, top slots above the **P8 and P9 headers**, and a generous rounded left-side finger cutout — all designed to print **100% support-free**.
 
 ![BeagleBone AI-64 enclosed case](bbai64-case-with-board.png)
 
@@ -24,7 +24,7 @@ Hugs the PCB within `1.0 mm` on all sides, **snaps together cleanly with zero ex
 - **256 hexagonal airflow vents:**
   - **Floor & roof honeycomb:** 70 floor hexes directly beneath the heatsink (`3.7 mm` plenum air gap under the fins) and 51 roof hexes across the screw-free lid (`7.0 mm` openings, `2.0 mm` webs).
   - **Four-wall staggered honeycomb:** 135 vertical-wall elongated hexagons (`42.9°` peak slope — zero overhangs > 45°) in two staggered rows per half, flowing cleanly around the finger cutout and internal snap zones, with 25 lower-rear hexes aligned directly behind the front-to-back heatsink fins.
-- **Clean flush rear I/O wall:** All five rear ports (`RJ45`, Dual `USB-A`, `Mini DisplayPort`, `5V DC` barrel jack, and oval `USB-C`) are cut directly into a smooth flush rear wall with rounded corners and subtle `0.55 mm × 42°` chamfered lead-in rims (zero recessed boxes, full `3 mm` wall strength, zero printing bridges).
+- **Rounded & chamfered recessed rear I/O bay (cable-verified):** A single `1.5 mm`-deep recessed I/O bay (`R3.5` rounded corners with a continuous `43°` chamfered perimeter bevel — zero printing overhangs) brings the recessed inner wall (`Y = 82.5 mm`) flush with the `RJ45`, Dual `USB-A`, and `5V DC` faces, with rounded (`R1.5`) port cutouts sized so standard molded cable plug boots — including chunky `13.5 × 10.5 mm` `Mini DisplayPort` and `13.0 × 7.5 mm` `USB-C` boots — seat all the way to each receptacle with zero interference.
 - **Generous rounded finger hole (left wall):** A `28 × 16 mm` (R7) smooth rounded opening centered on the split line for easy finger access to the `microSD` card slot and all three tactile buttons (`Power`, `Reset`, `Boot`).
 - **Top P8 & P9 header slots:** Rounded slots directly above `P9` (`61.5 × 8.1 mm`, R2) and `P8` (`66.6 × 8.1 mm`, R2) with `1.5 mm` clearance all around for jumper wires or ribbon headers.
 - **Internal board mounting:** 4 × M3 screw posts (`4.8 mm` shanks clearing the heatsink by `0.31 mm` at `MH1`, centered `3 mm × 9 mm` holes) plus the 5th corner support post at `(100.0, 1.1)` with `D42 relief`.
