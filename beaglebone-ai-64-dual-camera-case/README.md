@@ -5,6 +5,8 @@ Both ribbon cables leave the board's `CSI0` and `CSI1` connectors through notche
 
 ![BeagleBone AI-64 dual-camera case](bbai64-dualcam-case.png)
 
+To use other cameras (IMX477, STEVAL-66GYMAI1, Camera Module 3, HQ Camera), print a [swappable camera module](camera-modules/README.md) instead of the hood.
+
 ## Files
 
 | File | Description |
