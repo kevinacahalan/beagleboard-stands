@@ -3,6 +3,8 @@
 A variation of the [BeagleBone AI-64 enclosed case](../beaglebone-ai-64-case/README.md) with a snap-on front hood that holds two Raspberry Pi Camera Module 2 (IMX219) boards, modeled in [SolidCraft](https://solidcraft.io).
 Both ribbon cables leave the board's `CSI0` and `CSI1` connectors through notches in the tray, fold once inside the hood, and plug into the cameras without a twist.
 
+> **Not tested yet:** neither this case nor its [camera modules](camera-modules/README.md) has been printed or test-fitted. Fit was only checked in CAD. Print the hood or one camera plate first and check your cameras on it.
+
 ![BeagleBone AI-64 dual-camera case](bbai64-dualcam-case.png)
 
 To use other cameras (IMX477, STEVAL-66GYMAI1, Camera Module 3, HQ Camera), print a [swappable camera module](camera-modules/README.md) instead of the hood.
